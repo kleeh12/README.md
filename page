@@ -1,0 +1,43 @@
+# 🛍️ K.O_Import’s
+
+Bem-vindo à **K.O_Import’s**, sua loja virtual especializada em tecnologia, moda e acessórios!  
+Oferecemos os melhores produtos importados com qualidade, estilo e preço justo.  
+
+---
+
+## ✨ Produtos
+- ⌚ **Smartwatchs**  
+- 📱 **Celulares**  
+- 👕 **Vestuário Masculino**  
+- 🎧 **Acessórios Eletrônicos**  
+- 💻 **Produtos de Informática**
+
+---
+
+## 🎨 Identidade Visual
+- **Cores oficiais:** Dourado e Branco  
+- **Estilo:** Moderno, clean e sofisticado  
+
+---
+
+## 💳 Formas de Pagamento
+- 📲 Pix  
+- 💳 Cartão  
+- 💵 Dinheiro  
+
+---
+
+## 🚀 Deploy
+Este projeto está hospedado via **Netlify**:  
+🔗 [Acessar Loja Online](https://ko-imports.netlify.app) *(link será atualizado após deploy)*  
+
+---
+
+## 📂 Estrutura do Projeto
+```bash
+/
+├── index.html      # Página principal
+├── css/            # Estilos
+├── js/             # Scripts
+├── assets/         # Imagens e ícones
+
